@@ -1,6 +1,6 @@
 ##Minutes of Meetings
 
-#Meeting – online – 5:30 pm Tuesday September 23. 2025
+#Meeting – Discord online – 5:30 pm Tuesday September 23. 2025
 Present:
  Amine Mefti	
  Amir Gharibipour
@@ -18,7 +18,7 @@ Discussed the importance of stories and related stories to epics and tasks.
 Next meeting – part online – 6:30 pm Thursday Sept. 25 – meeting adjourned 6:15 pm
 
 
-#Meeting – online – 6:30 pm Thursday September 25. 2025
+#Meeting – Google Meet with TA – 6:30 pm Thursday September 25. 2025
 Present:
  Amine Mefti	
  Amir Gharibipour
