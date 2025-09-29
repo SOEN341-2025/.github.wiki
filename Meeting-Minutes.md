@@ -49,3 +49,12 @@ David - will finish coding events interface with add, delete, get and list all.
 Next meeting – Discord – 12:45 pm Monday Sept. 29 – meeting adjourned 7 pm
 2nd Next Meeting - Google Meet with TA - 6:30 pm Thursday Oct. 2 
 
+#Meeting – Discord – 12:45 pm Monday Sept. 29 2025
+Present:
+ Amir Gharibipour
+ David Cronin
+Discussed why the others were not present. There may have been confusion on the date and time.
+Amir - has approved my pull request for DB event interface
+David - will set up Wiki doc with meeting minutes in .github repository (must be public)
+Next Meeting - Google Meet with TA - 6:30 pm Thursday Oct. 2 - meeting adjourned 1:15 pm
+
