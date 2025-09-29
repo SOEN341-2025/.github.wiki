@@ -1,6 +1,6 @@
-##Minutes of Meetings
+## Minutes of Meetings
 
-#Meeting – Discord online – 5:30 pm Tuesday September 23. 2025
+# Meeting – Discord online – 5:30 pm Tuesday September 23. 2025
 Present:
  Amine Mefti	
  Amir Gharibipour
@@ -18,7 +18,7 @@ Discussed the importance of stories and related stories to epics and tasks.
 Next meeting – part online – 6:30 pm Thursday Sept. 25 – meeting adjourned 6:15 pm
 
 
-#Meeting – Google Meet with TA – 6:30 pm Thursday September 25. 2025
+# Meeting – Google Meet with TA – 6:30 pm Thursday September 25. 2025
 Present:
  Amine Mefti	
  Amir Gharibipour
@@ -38,7 +38,7 @@ No GIT experience - then meet at the library
 Next meeting – in person at Library – 5 pm Saturday Sept. 27 – meeting adjourned 7 pm
 
 
-#Meeting – H914– 4:30 pm Thursday September 25. 2025
+# Meeting – H914– 4:30 pm Thursday September 25. 2025
 Present:
  Amir Gharibipour
  David Cronin
@@ -49,7 +49,7 @@ David - will finish coding events interface with add, delete, get and list all.
 Next meeting – Discord – 12:45 pm Monday Sept. 29 – meeting adjourned 7 pm
 2nd Next Meeting - Google Meet with TA - 6:30 pm Thursday Oct. 2 
 
-#Meeting – Discord – 12:45 pm Monday Sept. 29 2025
+# Meeting – Discord – 12:45 pm Monday Sept. 29 2025
 Present:
  Amir Gharibipour
  David Cronin
