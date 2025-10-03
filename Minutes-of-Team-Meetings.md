@@ -58,4 +58,26 @@ Amir - has approved my pull request for DB event interface
 David - will set up Wiki doc with meeting minutes in .github repository (must be public)
 Next Meeting - Google Meet with TA - 6:30 pm Thursday Oct. 2 - meeting adjourned 1:15 pm
 
+# Meeting – Google Meet with TA – 6:30 pm Thursday October 2. 2025
+Present:
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Hala Abdulsamad
+ Odinakachukwu (Joshua) Obiudoh
+ Sukhdarshan Singh
+ Zara Grigoryan
+Met with TA - Farah Al Fahim (smfarahal.fahim@mail.concordia.ca) 
+Presented continuous integration automated testing (CI testing) in [node.js](http://node.js/)
+Agreed that the separate repositories would be kept as members are more used to it
+Difficulty of consolidation into one repository without losing work.
+Discussed the “Grading for Sprint 2” checklist
+Missing is task breakdown for some user stories and assignments of those tasks.
+Positive feedback on our work was received. 
+Meeting continued without TA on Discord
+Agreed to regular ON-LINE meetings Mondays at 12:45
+Agreed to meet as many F2F as possible this Sunday and possible future Sundays
+Sukhi booked library study room Sun Oct 12 - during break
+Next meeting – in person H913 – 11:30 Saturday Sept. 27 – meeting adjourned 7:30 pm
+
 
