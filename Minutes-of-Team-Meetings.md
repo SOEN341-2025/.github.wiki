@@ -17,6 +17,23 @@ Discussed the importance of stories and related stories to epics and tasks.
  Sukhi and AM  - have frontend experience
 Next meeting – part online – 6:30 pm Thursday Sept. 25 – meeting adjourned 6:15 pm
 
+# Meeting – in person H 9th floor – 6:30 pm Sunday October 5. 2025
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Hala Abdulsamad
+ Sukhdarshan Singh
+ Zara Grigoryan
+Resolved conflicts on Frontend code pull request
+Discussed the Sprint 2 tasks
+Approved Wiki documents
+Tasks breakdown for some user stories were assigned.
+Agreed to finalize tasks in next ON-LINE meeting on Mondays
+Next meeting – online – 12:45 pm Monday October 6 – meeting adjourned 2:30 pm
+
+
 
 # Meeting – Google Meet with TA – 6:30 pm Thursday September 25. 2025
 Present:
