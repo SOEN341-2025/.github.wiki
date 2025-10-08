@@ -97,4 +97,14 @@ Agreed to meet as many F2F as possible this Sunday and possible future Sundays
 Sukhi booked library study room Sun Oct 12 - during break
 Next meeting – in person H913 – 11:30 Saturday Sept. 27 – meeting adjourned 7:30 pm
 
+# Meeting – in person H 9th – 12.45 pm Monday October 6. 2025
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Sukhdarshan Singh
+ Amir - to work on integration
+ Amine and Suki -  to work on Frontend
+ David - to implement JWT authentication
+Next meeting – online – 6:30 pm Thursday October 9. 2025 – meeting adjourned 1:30 pm
 
