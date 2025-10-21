@@ -145,6 +145,7 @@ Present:
  David Cronin
  Sukhdarshan Singh
  Odinakachukwu (Joshua) Obiudoh
+ Zara Grigoryan
 Discussed progress on frontend/backend integration
 Joshua - implementing email feature
 Discussed options for 4th feature: AI interface or waitlist for events
