@@ -102,9 +102,51 @@ Present:
  Amine Mefti
  Amir Gharibipour
  David Cronin
+ Djess Ndjiongue
  Sukhdarshan Singh
  Amir - to work on integration
  Amine and Suki -  to work on Frontend
  David - to implement JWT authentication
 Next meeting – online – 6:30 pm Thursday October 9. 2025 – meeting adjourned 1:30 pm
+
+# Meeting – Google Meet with TA – 6:30 pm Thursday October 9 2025
+Met with TA - Farah Al Fahim (smfarahal.fahim@mail.concordia.ca) 
+Present:
+ Amine Mefti
+ David Cronin (late)
+ Djess Ndjiongue
+ Sukhdarshan Singh
+ Hala Abdulsamad
+ Odinakachukwu (Joshua) Obiudoh
+ Zara Grigoryan
+Zara - demonstrated app to the TA
+Feedback was positive 
+Next meeting – F2F Library: Italy room– noon Sunday October 12. 2025 – meeting adjourned 7:30 pm
+
+# Meeting – F2F Library: Italy room– noon Sunday October 12. 2025
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Sukhdarshan Singh
+ Hala Abdulsamad
+ Odinakachukwu (Joshua) Obiudoh
+ Zara Grigoryan
+Discussed frontend/backend integration
+Discussed options for 4th feature: AI interface or waitlist for events
+Tasks distributed and some pair programming was done
+Next meeting – online - 12:45 pm Monday October 20. 2025 – meeting adjourned 2:30 pm
+
+# Meeting – online - 12:45 pm Monday October 20. 2025
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Sukhdarshan Singh
+ Odinakachukwu (Joshua) Obiudoh
+Discussed progress on frontend/backend integration
+Joshua - implementing email feature
+Discussed options for 4th feature: AI interface or waitlist for events
+Next meeting – Google Meet w/ TA - Thursday October 23. 2025 – meeting adjourned 1:45 pm
 
