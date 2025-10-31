@@ -151,3 +151,36 @@ Joshua - implementing email feature
 Discussed options for 4th feature: AI interface or waitlist for events
 Next meeting – Google Meet w/ TA - Thursday October 23. 2025 – meeting adjourned 1:45 pm
 
+# Meeting – Google Meet w/ TA - Thursday October 23. 2025 6:30 pm
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Sukhdarshan Singh
+ Hala Abdulsamad
+ Odinakachukwu (Joshua) Obiudoh
+ Zara Grigoryan
+Received positive feedback for Sprint2 - full marks
+Proposed wait list as fourth feature of the site
+No specific tasks delegated due to other midterm pressures.
+Next meeting – Google Meet w/ TA - Thursday October 30. 2025 – meeting adjourned 7:00 pm
+
+# Meeting – Google Meet w/ TA - Thursday October 30. 2025 6:30 pm
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Sukhdarshan Singh
+ Odinakachukwu (Joshua) Obiudoh
+ Zara Grigoryan
+Amir presented our Sprint 3 work to date
+Positive feedback - "ahead of other teams"
+Questions asked about authentication methods.
+ Amir & Sukhi - continue back/front integration
+ Amine - improve email sending
+ David - create CI tests for admin, user and roles 
+Next meeting – online or H9 - Monday November 3. 2025 12:30 pm – meeting adjourned 7:00 pm
+
+
