@@ -183,4 +183,19 @@ Questions asked about authentication methods.
  David - create CI tests for admin, user and roles 
 Next meeting – online or H9 - Monday November 3. 2025 12:30 pm – meeting adjourned 7:00 pm
 
+# Meeting – online - Monday November 3. 2025 12:30 pm
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Sukhdarshan Singh
+ Odinakachukwu (Joshua) Obiudoh
+ Zara Grigoryan
+Discussed our Sprint 3 work - consensus is "ahead of other teams"
+Discussed final presentation - prof says details to come
+Likely presentation dates Nov 25 or 27
+ David - create outline of 10 slide Google Slides presentation
+ Amir - continue backend
+Next meeting – Google Meet w/ TA - Thursday November 6th 2025 6:30 pm – meeting adjourned 1:00 pm
 
