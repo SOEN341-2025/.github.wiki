@@ -191,6 +191,7 @@ Present:
  Djess Ndjiongue
  Sukhdarshan Singh
  Odinakachukwu (Joshua) Obiudoh
+ Hala Abdulsamad
  Zara Grigoryan
 Discussed our Sprint 3 work - consensus is "ahead of other teams"
 Discussed final presentation - prof says details to come
@@ -199,3 +200,32 @@ Likely presentation dates Nov 25 or 27
  Amir - continue backend
 Next meeting – Google Meet w/ TA - Thursday November 6th 2025 6:30 pm – meeting adjourned 1:00 pm
 
+# Meeting – Google Meet w/ TA - Thursday November 6th 2025 6:30 pm
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Sukhdarshan Singh
+ Odinakachukwu (Joshua) Obiudoh
+ Hala Abdulsamad
+ Zara Grigoryan
+Discussed our Sprint 3 work - grade 5/5
+Next meeting – in person Sunday Nov 9th 1pm – meeting adjourned 7:00 pm
+
+# Meeting – in person changed to online Sunday Nov 9th 1pm
+Present:
+ Amine Mefti
+ Amir Gharibipour
+ David Cronin
+ Djess Ndjiongue
+ Sukhdarshan Singh
+ Odinakachukwu (Joshua) Obiudoh
+ Hala Abdulsamad
+ Zara Grigoryan
+Snowstorm and bus strike !
+David - slides
+Amir - backend
+Sukhi - frontend
+Djess - coordination issues
+Next meeting – online Monday November 10 12:30 pm – meeting adjourned 2:00 pm
